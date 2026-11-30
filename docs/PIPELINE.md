@@ -215,6 +215,18 @@ shown.
 | RQ1 at equal predicted damage | `p7_rq1_damage_bands.py`, once per data folder (both page sets, page and document bootstrap) |
 | Score cut-off | `TAU=0.3` and `TAU=0.7` on `p4_structural_errors`, `p5_ocr_downstream`, `p5_rq2_metric_validity`. These overwrite the 0.5 folders, so copy those first; the results go to `*_tau0.3` and `*_tau0.7` |
 
+### Step 8: Review checks (P8)
+These answer the review of the paper. Each runs on top of the finished steps above; details and run times are in
+`docs/phases/P8_review_checks/NOTES_khizar.md` and `NOTES_alishba.md`.
+
+| Check | How |
+|---|---|
+| Conclusions without any one detector (15 detector sets) | `p8_detector_exclusion.py`, on both page sets |
+| RQ2 is a layout effect, not OCR noise | `TEXT=clean python scripts/p5_ocr_downstream.py`, then `p8_cleantext_reading.py`, on both page sets |
+| Pairs at unequal severities (5 pairs × 6 combinations, test pages) | `p7_cross_severity.py`, inference with `CONFIGS=../RDLD_data_test/degraded/configs_xsev.csv`, then `p8_cross_severity_interaction.py` |
+| Seed and order replicates on the test pages | `p4_seed_replicate.py` and `p3_order_check.py`, unchanged, with `RDLD_DATA=../RDLD_data_test` |
+| Geometric pilot: rotation and keystoning at severity 2 (test pages) | `p8_geometric_pairs.py`, inference with `CONFIGS=../RDLD_data_test/degraded/configs_geom.csv`, then `p8_geometric_interaction.py` |
+
 ### Reproduction check from a fresh clone
 On 18 Nov 2026 the repository was cloned from GitHub into an empty folder and rebuilt with the steps above. All 44
 comparisons with our results were identical, byte for byte:
@@ -245,6 +257,24 @@ Validation page set: `RDLD_data/results`; test page set: `RDLD_data_test/results
 | YOLO size vs generation | `p4/rq3/benchmark_rankings.csv`, `p4/structural/structural_rates.csv` |
 | mAP vs reading quality | `p5/rq2/metric_vs_downstream_correlation.csv`, `ranking_agreement.csv`, `within_condition_correlation.csv` |
 | Score cut-off sensitivity | `p4/structural_tau0.3`, `_tau0.7`; `p5/rq2_tau0.3`, `_tau0.7` |
+| Conclusions hold without any one detector | `p8/detector_exclusion/exclusion_summary.csv` |
+| RQ2 holds with clean-page words (−0.73 and −0.74) | `p8/cleantext_reading/within_condition.csv`, `agreement.csv` |
+| Pairs at unequal severities compound (235 super, 17 sub) | test pages, `p8/cross_severity/xsev_summary.csv`, `xsev_vs_same.csv` |
+| Second seed: τ 0.97 singles, 0.94 pairs (test pages) | test pages, `p8/seed_noise_floor/seed_noise_floor.csv` |
+| Geometric pilot: rotation compounds, keystoning does not; I_frame changes no class | test pages, `p8/geometric/geom_summary.csv`, `geom_singles.csv`, `geom_by_degradation.csv` |
+
+### Results in the long version of the paper only
+The submitted paper is 8 pages. A longer version (10 pages) had the results below, which were cut for space or because
+they are weaker claims. They are kept here with their source, so nothing reported earlier is lost.
+
+| Result | Why it is not in the 8-page paper | File and notes |
+|---|---|---|
+| Pixel-level interaction, `100 (d_A+B − d_A − d_B)` with `d = 1 − MS-SSIM`, is positive for only 17.9% (validation) and 16.7% (test) of pairs, and correlates weakly with the detector interaction (−0.33 to 0.30) | Rests on one image metric with weak correlations; no RQ needs it | `p3/iq_vs_accuracy/interaction_correlation.csv`; `docs/phases/P3_main_experiment/NOTES_alishba.md`, Section 3.3 |
+| Predicted damage and I_mult are only weakly correlated (Spearman 0.06 and 0.13) | Space; the damage-band result stays in the paper | `p7/rq1_damage/`; `docs/phases/P7_extension/NOTES_khizar.md`, Section 3.11 |
+| YOLO size × generation: YOLOv11 keeps about 7 points less retention than YOLO26 on singles and 11 on pairs, its missed regions on severity-3 pairs rise 37 to 42 points (23 to 26 for YOLO26), and size changes retention by at most 1.8 points | The two generations were trained for different lengths (100 and 40 epochs), so it says nothing about the architecture | `p4/rq3/benchmark_rankings.csv`, `p4/structural/structural_rates.csv`; P4 notes |
+| Full mRD order (YOLO26-l, YOLO26-m, YOLOv11-l, YOLOv11-m, then the transformers); mRD vs retention τ is 0.07 for the first eight detectors | Space; the τ over all eleven stays in the paper | `p2/evaluation/mrd.csv`, `p4/rq3/benchmark_rankings.csv` |
+| Operating threshold table (validation): within-condition ρ(mAP, WER) 0.00 / −0.73 / −0.65 at 0.3 / 0.5 / 0.7; best by mAP is best by WER in 29.7 / 40.5 / 45.9% of conditions; missed regions on pairs 8.4 / 20.7 / 39.8%; merged 17.7 / 14.8 / 8.9%. At 0.3, duplicate share vs WER is 0.81 | Space; the key sentence stays in the paper | `p4/structural_tau0.3`, `_tau0.7`; `p5/rq2_tau0.3`, `_tau0.7` |
+| Page and data details: all pages are 1025 × 1025 pixels; the overlap check compared 160 validation and 1,431 fine-tuning documents; a repeat inference on 48 pages gave identical predictions | Space | `p7/test_split_leakage.csv`; P7 notes; Section 3 above |
 
 The written account of every number is in the phase notes, `docs/phases/P*/NOTES_khizar.md` and `NOTES_alishba.md`.
 The cross-RQ summary is `docs/phases/P6_writeup/RESULTS_SYNTHESIS.md`.

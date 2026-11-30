@@ -11,12 +11,12 @@ once. We apply eight image-only RoDLA degradations alone and in all same-severit
 sets of 300 DocLayNet pages (one from the validation split, one from the official test split, 50 pages from each of 6
 categories). That gives 109 conditions per page set: 1 clean, 24 single and 84 pair. Eleven layout detectors from six
 architecture families are evaluated on every condition. Degradations are image-only, so the ground-truth boxes stay
-valid.
+valid. A pilot adds two geometric degradations, rotation and keystoning (Phase P8).
 
 | RQ | Question |
 |---|---|
-| RQ1 | Do degradations combine additively, or do they compound? For a pair A+B, the interaction compares the pair's mAP loss with an additive null, `I_add = D(A+B) − D(A) − D(B)`, and a multiplicative null, `I_mult = 100 [R(A) R(B) − R(A+B)]` (D = drop, R = retention). |
-| RQ2 | Does mAP predict the quality of the text a downstream reader extracts under degradation? |
+| RQ1 | Do document degradations combine additively, or do they compound? For a pair A+B, the interaction compares the pair's mAP loss with an additive null, `I_add = D(A+B) − D(A) − D(B)`, and a multiplicative null, `I_mult = 100 [R(A) R(B) − R(A+B)]` (D = drop, R = retention). |
+| RQ2 | Does mAP predict the quality of the text that a downstream reader extracts under degradation? |
 | RQ3 | Are clean-condition detector rankings preserved under single and compound degradation? |
 
 ## Where to start
@@ -26,6 +26,8 @@ valid.
 | See the results, phase by phase, without running anything | `explanation_guide/` (notebook with stored outputs, and the same as a PDF) |
 | Reproduce the study or run it locally | **`docs/PIPELINE.md`**, the full run order, with every command, its outputs and its run time |
 | Understand a specific number | `docs/phases/P*/NOTES_khizar.md` and `NOTES_alishba.md`, and `docs/phases/P6_writeup/RESULTS_SYNTHESIS.md` |
+| Find the file behind a number in the paper, or a result that did not fit in the 8-page paper | `docs/PIPELINE.md`, Section 4 |
+| See the checks asked for in the review of the paper | `docs/phases/P8_review_checks/` |
 
 ## Reproducing the study
 
@@ -48,13 +50,14 @@ analysis tables matched our results byte for byte (`docs/PIPELINE.md`, "Reproduc
 
 ```
 rdld/                 shared package: paths, DocLayNet schema, degradations, detectors, evaluation, intervals
-scripts/              numbered phase scripts (p0_ ... p7_), run in the order given in docs/PIPELINE.md
+scripts/              numbered phase scripts (p0_ ... p8_), run in the order given in docs/PIPELINE.md
 third_party/          RoDLA perturbation code (unchanged) and ocrodeg
 docs/PIPELINE.md      how to run everything, step by step, and where each paper number comes from
 docs/RUNBOOK.md       the short version: download, then build the page sets
 docs/phases/          one folder per phase, one notes file per person
 docs/base_paper/      base paper details and links
 explanation_guide/    results walkthrough: executed notebook and PDF
+paper_figures/        script and PDFs of the four figures in the paper
 literature_search/    search scripts, log, records and references
 figures/              figures from the feasibility stage
 requirements.txt      exact package versions
