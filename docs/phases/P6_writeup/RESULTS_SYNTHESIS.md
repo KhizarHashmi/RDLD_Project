@@ -3,7 +3,8 @@
 **Status:** results for 11 detectors on two page sets, 2026-11-10. Methodology checks in
 `docs/phases/P7_extension/NOTES_khizar.md`, Section 7 (three small items still open). Source of every number: the phase
 notes (`docs/phases/P*/NOTES_*.md`) and the result files under `RDLD_data/results/` (validation pages),
-`RDLD_data_test/results/` (test pages) and the two document-bootstrap roots. Workstream B (Khizar) notes are on branch
+`RDLD_data_test/results/` (test pages) and the two document-bootstrap roots. The checks asked for in the review of the paper (P8) are in
+`docs/phases/P8_review_checks/`; none of them changes an answer below. Workstream B (Khizar) notes are on branch
 `khizar`; Workstream A (Alishba) notes on branch `alishba`. Where a result changed from the 8-detector run, the earlier
 number is given.
 
@@ -44,7 +45,7 @@ validation and their order changes between page sets. DETR drops 11.7 points on 
 documents do not explain it. Its model card does not name the DocLayNet splits it was trained on, so we cannot rule
 out that it saw validation pages in training. Title has 6 boxes on the validation pages and 19 on the test pages; see P7 notes.
 
-## RQ1 - Do degradations compound?
+## RQ1 - Do document degradations combine additively, or do they compound?
 
 **Answer: mostly near-additive, but on average worse than multiplicative, with a set of strongly super-additive pairs
 from every detector family. Growth with severity depends on the detector. Compounding is created by the detector, not
@@ -71,7 +72,7 @@ the pixels. Holds on both page sets and under both bootstrap schemes.**
 10. The document bootstrap widens the median interval by 16% (validation) and 34% (test); about a fifth to a third of the
     significant cells become n.s. No conclusion changes. *(P7-K)*
 
-## RQ2 - Does mAP predict downstream quality?
+## RQ2 - Does mAP predict the quality of the text that a downstream reader extracts under degradation?
 
 **Answer: partially. mAP tracks WER within a condition (ρ ≈ −0.73 on both page sets) but often picks a different best
 detector, is blind to duplicated output, and the proposed UW-mAP gives no gain. At a lower score cut-off its link to WER
@@ -100,7 +101,7 @@ disappears.**
 8. UW-mAP: robust to its weights (drop ratio 1.06 [1.02, 1.09] validation, 1.05 [1.01, 1.09] test) but no better than mAP:
    within condition ρ with WER −0.73 vs −0.73 (validation), −0.74 vs −0.73 (test); pooled −0.91 vs −0.92 and −0.90 vs −0.91. *(P5-K)*
 
-## RQ3 - Are detector rankings preserved?
+## RQ3 - Are clean-condition detector rankings preserved under single and compound degradation?
 
 **Answer: no, rankings break down with damage, on both page sets, under every interval method and detector set. Pairing
 itself does not consistently scramble them beyond what the extra damage explains, and single and compound benchmarks give

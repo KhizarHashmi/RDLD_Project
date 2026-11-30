@@ -14,6 +14,7 @@ measurements, and Khizar's side uses those images and produces detections and de
 | **P5** Downstream link | Weighted mAP and weight sensitivity; mAP versus downstream | OCR pipeline; WER and text measures |
 | **P6** Results | Results synthesis and research paper | Results synthesis and research paper |
 | **P7** Detector extension | Added detector wrappers; RF-DETR fine-tuning | RF-DETR training data with leakage checks |
+| **P8** Review checks | Detector exclusion sets; clean-text reading comparison; interaction at mixed severities; geometric interaction with an equivariant reference | Clean-text reading runs; mixed-severity pairs; geometric pilot pairs (rotation, keystoning) |
 
 ## Where notes go
 
