@@ -1,0 +1,301 @@
+id,doc_category,collection,original_filename,page_no,width,height,n_regions,classes_present
+0000,financial_reports,ann_reports_00_04_fancy,NASDAQ_FFIN_2002.pdf,9,1025,1025,8,Caption|Page-footer|Picture|Section-header|Text
+0001,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,83,1025,1025,10,Page-footer|Page-header|Section-header|Table|Text
+0002,financial_reports,ann_reports_00_04_fancy,NASDAQ_ATRI_2003.pdf,24,1025,1025,16,Page-footer|Picture|Section-header|Text
+0003,financial_reports,ann_reports_00_04_fancy,NASDAQ_EEFT_2000.pdf,12,1025,1025,16,Footnote|Page-footer|Picture|Section-header|Text
+0004,financial_reports,ann_reports_00_04_fancy,NYSE_HNI_2003.pdf,48,1025,1025,17,Page-footer|Page-header|Section-header|Table|Text
+0005,financial_reports,ann_reports_00_04_fancy,NASDAQ_ATRI_2003.pdf,20,1025,1025,12,Page-footer|Section-header|Table|Text
+0006,financial_reports,ann_reports_00_04_fancy,ASX_MRM_2000.pdf,57,1025,1025,18,List-item|Page-footer|Page-header|Picture|Section-header|Table|Text
+0007,financial_reports,ann_reports_00_04_fancy,NASDAQ_SHEN_2003.pdf,23,1025,1025,9,Page-footer|Page-header|Section-header|Table|Text
+0008,financial_reports,ann_reports_00_04_fancy,NYSE_HRL_2004.pdf,43,1025,1025,21,Page-footer|Section-header|Table|Text
+0009,financial_reports,ann_reports_00_04_fancy,NYSE_HNI_2003.pdf,49,1025,1025,13,Page-footer|Section-header|Table|Text
+0010,financial_reports,ann_reports_00_04_fancy,ASX_STO_2004.pdf,75,1025,1025,12,List-item|Page-footer|Section-header|Table|Text
+0011,financial_reports,ann_reports_00_04_fancy,NASDAQ_EMMS_2004.pdf,0,1025,1025,12,Picture|Text|Title
+0012,financial_reports,ann_reports_00_04_fancy,NYSE_HIG_2001.pdf,38,1025,1025,2,Page-header
+0013,financial_reports,ann_reports_00_04_fancy,NYSE_MGM_2004.pdf,49,1025,1025,10,Caption|Page-header|Picture|Section-header|Text
+0014,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,93,1025,1025,9,Page-footer|Page-header|Section-header|Table|Text
+0015,financial_reports,ann_reports_00_04_fancy,NASDAQ_SHEN_2003.pdf,53,1025,1025,14,Page-footer|Page-header|Section-header|Table|Text
+0016,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,1,1025,1025,26,Page-header|Picture|Section-header|Table|Text
+0017,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,95,1025,1025,5,List-item|Page-footer|Page-header|Table|Text
+0018,financial_reports,ann_reports_00_04_fancy,NYSE_HIG_2001.pdf,10,1025,1025,8,Page-footer|Picture|Text
+0019,financial_reports,ann_reports_00_04_fancy,NYSE_HIG_2001.pdf,14,1025,1025,10,Page-footer|Picture|Section-header|Text
+0020,financial_reports,ann_reports_00_04_fancy,NYSE_HRL_2004.pdf,15,1025,1025,10,List-item|Page-footer|Picture|Section-header|Text
+0021,financial_reports,ann_reports_00_04_fancy,NASDAQ_SHEN_2003.pdf,27,1025,1025,12,Page-footer|Page-header|Section-header|Table|Text
+0022,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,46,1025,1025,22,Caption|Page-footer|Page-header|Picture|Section-header|Text
+0023,financial_reports,ann_reports_00_04_fancy,NASDAQ_ATRI_2003.pdf,15,1025,1025,8,Page-footer|Page-header|Picture|Section-header|Table|Text
+0024,financial_reports,ann_reports_00_04_fancy,NASDAQ_SANM_2004.pdf,22,1025,1025,5,Page-header|Section-header|Text
+0025,financial_reports,ann_reports_00_04_fancy,ASX_STO_2004.pdf,72,1025,1025,13,Page-footer|Section-header|Table|Text
+0026,financial_reports,ann_reports_00_04_fancy,NASDAQ_SHEN_2003.pdf,24,1025,1025,10,Page-footer|Page-header|Section-header|Table|Text
+0027,financial_reports,ann_reports_00_04_fancy,ASX_STO_2004.pdf,36,1025,1025,6,List-item|Page-footer|Picture|Table
+0028,financial_reports,ann_reports_00_04_fancy,NYSE_HNI_2003.pdf,30,1025,1025,9,Section-header|Text
+0029,financial_reports,ann_reports_00_04_fancy,ASX_MRM_2000.pdf,48,1025,1025,7,Page-footer|Picture|Section-header|Table|Text
+0030,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,89,1025,1025,9,Page-footer|Page-header|Section-header|Table|Text
+0031,financial_reports,ann_reports_00_04_fancy,ASX_MRM_2000.pdf,36,1025,1025,10,List-item|Page-footer|Page-header|Picture|Table|Text
+0032,financial_reports,ann_reports_00_04_fancy,NYSE_HIG_2001.pdf,33,1025,1025,4,Page-footer|Section-header|Table|Text
+0033,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,47,1025,1025,15,Caption|Page-footer|Page-header|Picture|Section-header|Text
+0034,financial_reports,ann_reports_00_04_fancy,NASDAQ_ATRI_2003.pdf,21,1025,1025,9,Page-footer|Page-header|Section-header|Table|Text
+0035,financial_reports,ann_reports_00_04_fancy,NYSE_RSG_2004.pdf,1,1025,1025,20,Picture|Section-header|Table|Text
+0036,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,8,1025,1025,5,Page-footer|Page-header|Picture
+0037,financial_reports,ann_reports_00_04_fancy,NYSE_HNI_2003.pdf,52,1025,1025,15,Page-footer|Page-header|Section-header|Table|Text
+0038,financial_reports,ann_reports_00_04_fancy,NASDAQ_EEFT_2000.pdf,10,1025,1025,15,Page-footer|Picture|Section-header|Text
+0039,financial_reports,ann_reports_00_04_fancy,NASDAQ_EEFT_2000.pdf,9,1025,1025,17,Footnote|Page-footer|Page-header|Picture|Section-header|Text
+0040,financial_reports,ann_reports_00_04_fancy,NASDAQ_EEFT_2000.pdf,20,1025,1025,17,Page-footer|Section-header|Table|Text
+0041,financial_reports,ann_reports_00_04_fancy,NYSE_MGM_2004.pdf,63,1025,1025,14,Page-header|Section-header|Table|Text
+0042,financial_reports,ann_reports_00_04_fancy,NYSE_HRL_2004.pdf,32,1025,1025,4,Page-footer|Section-header|Table|Text
+0043,financial_reports,ann_reports_00_04_fancy,NASDAQ_SANM_2004.pdf,19,1025,1025,13,Page-header|Picture|Section-header|Text
+0044,financial_reports,ann_reports_00_04_fancy,NYSE_HRL_2004.pdf,18,1025,1025,12,Page-footer|Section-header|Table|Text
+0045,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,109,1025,1025,5,Caption|Page-footer|Page-header|Table|Text
+0046,financial_reports,ann_reports_00_04_fancy,ASX_STO_2004.pdf,87,1025,1025,28,List-item|Page-footer|Section-header|Text
+0047,financial_reports,ann_reports_00_04_fancy,NYSE_MGM_2004.pdf,52,1025,1025,4,Page-header|Table|Text
+0048,financial_reports,ann_reports_00_04_fancy,OTC_NSANY_2004.pdf,48,1025,1025,22,Caption|Page-footer|Picture|Section-header|Text
+0049,financial_reports,ann_reports_00_04_fancy,ASX_MRM_2000.pdf,32,1025,1025,23,List-item|Page-footer|Picture|Section-header|Text
+0050,scientific_articles,arxiv_doublespaced,1010.2692.pdf,21,1025,1025,5,Caption|Page-footer|Page-header|Picture
+0051,scientific_articles,arxiv_doublespaced,1410.5885.pdf,64,1025,1025,13,Formula|Page-footer|Text
+0052,scientific_articles,arxiv_doublespaced,1410.5885.pdf,7,1025,1025,9,Caption|Formula|Page-footer|Picture|Text
+0053,scientific_articles,arxiv_doublespaced,1511.06352.pdf,3,1025,1025,6,Page-footer|Section-header|Text
+0054,scientific_articles,arxiv_doublespaced,1509.01678.pdf,26,1025,1025,10,Caption|Page-footer|Picture|Text
+0055,scientific_articles,arxiv_doublespaced,1410.5885.pdf,59,1025,1025,11,Formula|Page-footer|Text
+0056,scientific_articles,arxiv_doublespaced,1504.02490.pdf,9,1025,1025,18,List-item|Page-header|Text
+0057,scientific_articles,arxiv_doublespaced,1504.02490.pdf,7,1025,1025,9,Caption|Page-header|Picture|Section-header|Text
+0058,scientific_articles,arxiv_doublespaced,1511.06352.pdf,29,1025,1025,9,List-item|Page-footer
+0059,scientific_articles,arxiv_doublespaced,1410.5885.pdf,29,1025,1025,6,Caption|Page-footer|Picture|Section-header|Text
+0060,scientific_articles,arxiv_doublespaced,1010.2692.pdf,12,1025,1025,14,List-item|Page-footer|Page-header|Section-header|Text
+0061,scientific_articles,arxiv_doublespaced,1511.06352.pdf,22,1025,1025,3,Page-footer|Text
+0062,scientific_articles,arxiv_doublespaced,1511.06352.pdf,41,1025,1025,3,Caption|Page-footer|Picture
+0063,scientific_articles,arxiv_doublespaced,1410.5885.pdf,77,1025,1025,2,Page-footer|Text
+0064,scientific_articles,arxiv_doublespaced,1509.01678.pdf,17,1025,1025,12,Formula|Page-footer|Text
+0065,scientific_articles,arxiv_doublespaced,1010.2692.pdf,1,1025,1025,8,Page-footer|Page-header|Section-header|Text
+0066,scientific_articles,arxiv_doublespaced,1511.06352.pdf,20,1025,1025,5,Page-footer|Text
+0067,scientific_articles,arxiv_doublespaced,1509.01678.pdf,40,1025,1025,7,List-item|Page-footer|Section-header|Text
+0068,scientific_articles,arxiv_doublespaced,1010.2692.pdf,16,1025,1025,7,Page-footer|Page-header|Text
+0069,scientific_articles,arxiv_doublespaced,1410.5885.pdf,74,1025,1025,8,Caption|Footnote|Page-footer|Picture|Text
+0070,scientific_articles,arxiv_doublespaced,1511.06352.pdf,28,1025,1025,10,List-item|Page-footer|Section-header
+0071,scientific_articles,arxiv_doublespaced,1511.06352.pdf,1,1025,1025,7,List-item|Page-footer|Section-header|Text
+0072,scientific_articles,arxiv_doublespaced,1611.06217.pdf,15,1025,1025,14,Formula|Page-footer|Section-header|Text
+0073,scientific_articles,arxiv_doublespaced,1503.05621.pdf,11,1025,1025,9,Formula|List-item|Page-footer|Section-header|Text
+0074,scientific_articles,arxiv_doublespaced,1611.06217.pdf,16,1025,1025,14,Formula|Page-footer|Text
+0075,scientific_articles,arxiv_doublespaced,1611.06217.pdf,29,1025,1025,7,Page-footer|Section-header|Text
+0076,scientific_articles,arxiv_doublespaced,1511.06352.pdf,32,1025,1025,10,List-item|Page-footer
+0077,scientific_articles,arxiv_doublespaced,1509.01678.pdf,30,1025,1025,9,Caption|Formula|Page-footer|Picture|Section-header|Text
+0078,scientific_articles,arxiv_doublespaced,1611.06217.pdf,28,1025,1025,5,Page-footer|Section-header|Text
+0079,scientific_articles,arxiv_doublespaced,1410.5885.pdf,18,1025,1025,13,Footnote|Formula|Page-footer|Section-header|Text
+0080,scientific_articles,arxiv_doublespaced,1611.06217.pdf,37,1025,1025,15,Formula|Page-footer|Text
+0081,scientific_articles,arxiv_doublespaced,1509.01678.pdf,8,1025,1025,15,Formula|List-item|Page-footer|Section-header|Text
+0082,scientific_articles,arxiv_doublespaced,1108.3355.pdf,6,1025,1025,9,Formula|Page-footer|Text
+0083,scientific_articles,arxiv_doublespaced,1503.05621.pdf,30,1025,1025,14,List-item|Page-footer
+0084,scientific_articles,arxiv_doublespaced,1108.3355.pdf,10,1025,1025,10,List-item|Page-footer|Section-header|Text
+0085,scientific_articles,arxiv_doublespaced,1503.05621.pdf,20,1025,1025,5,Page-footer|Section-header|Text
+0086,scientific_articles,arxiv_doublespaced,1611.06217.pdf,42,1025,1025,4,Caption|Page-header|Table|Text
+0087,scientific_articles,arxiv_doublespaced,1410.5885.pdf,13,1025,1025,15,Formula|Page-footer|Text
+0088,scientific_articles,arxiv_doublespaced,1611.06217.pdf,40,1025,1025,10,Formula|Page-footer|Section-header|Text
+0089,scientific_articles,arxiv_doublespaced,1108.3355.pdf,18,1025,1025,6,List-item|Page-footer|Section-header|Text
+0090,scientific_articles,arxiv_doublespaced,1509.01678.pdf,23,1025,1025,17,Formula|Page-footer|Text
+0091,scientific_articles,arxiv_doublespaced,1511.06352.pdf,5,1025,1025,8,Formula|Page-footer|Section-header|Text
+0092,scientific_articles,arxiv_doublespaced,1503.05621.pdf,31,1025,1025,14,List-item|Page-footer
+0093,scientific_articles,arxiv_doublespaced,1511.06352.pdf,30,1025,1025,10,List-item|Page-footer
+0094,scientific_articles,arxiv_doublespaced,1504.02490.pdf,4,1025,1025,16,Caption|Page-header|Section-header|Table|Text
+0095,scientific_articles,arxiv_doublespaced,1410.5885.pdf,71,1025,1025,13,Formula|Page-footer|Section-header|Text
+0096,scientific_articles,arxiv_doublespaced,1511.06352.pdf,10,1025,1025,7,Formula|Page-footer|Section-header|Text
+0097,scientific_articles,arxiv_doublespaced,1511.06352.pdf,0,1025,1025,12,Footnote|Page-footer|Page-header|Section-header|Text|Title
+0098,scientific_articles,arxiv_doublespaced,1010.2692.pdf,7,1025,1025,12,Formula|List-item|Page-footer|Page-header|Section-header|Text
+0099,scientific_articles,arxiv_doublespaced,1509.01678.pdf,1,1025,1025,6,Page-footer|Text
+0100,government_tenders,bavaria_tenders,Auftragsbekanntmachung_National.pdf,1,1025,1025,22,List-item|Page-footer|Text
+0101,government_tenders,bavaria_tenders,Auftragsbekanntmachung_National.pdf,0,1025,1025,33,List-item|Page-footer|Section-header|Text|Title
+0102,government_tenders,bavaria_tenders,Auftragsbekanntmachung_National.pdf,2,1025,1025,19,List-item|Page-footer|Section-header|Text
+0103,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,34,1025,1025,33,List-item|Page-footer|Section-header|Text
+0104,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,4,1025,1025,29,List-item|Page-footer|Section-header|Text
+0105,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,29,1025,1025,25,List-item|Page-footer|Page-header|Section-header|Text
+0106,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,21,1025,1025,26,List-item|Page-footer|Section-header|Text
+0107,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,30,1025,1025,24,List-item|Page-footer|Section-header|Text
+0108,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,54,1025,1025,24,List-item|Page-footer|Section-header|Text
+0109,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,47,1025,1025,23,List-item|Page-footer|Section-header|Text
+0110,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,52,1025,1025,26,Page-footer|Section-header|Text
+0111,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,45,1025,1025,27,List-item|Page-footer|Section-header|Text
+0112,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,12,1025,1025,19,List-item|Page-footer|Page-header|Section-header|Text
+0113,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,22,1025,1025,30,List-item|Page-footer|Section-header|Text
+0114,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,11,1025,1025,19,List-item|Page-footer|Section-header|Text
+0115,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,43,1025,1025,23,List-item|Page-footer|Section-header|Text
+0116,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,28,1025,1025,22,List-item|Page-footer|Section-header|Text
+0117,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,6,1025,1025,21,List-item|Page-footer|Page-header|Section-header|Text
+0118,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,15,1025,1025,31,List-item|Page-footer|Section-header|Text
+0119,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,42,1025,1025,19,List-item|Page-footer|Text
+0120,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,17,1025,1025,21,List-item|Page-footer|Section-header|Text
+0121,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,0,1025,1025,45,List-item|Page-footer|Page-header|Section-header|Title
+0122,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,27,1025,1025,26,List-item|Page-footer|Section-header|Text
+0123,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,46,1025,1025,19,List-item|Page-footer|Section-header|Text
+0124,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,23,1025,1025,26,List-item|Page-footer|Section-header|Text
+0125,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,31,1025,1025,21,List-item|Page-footer|Section-header|Text
+0126,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,55,1025,1025,15,List-item|Page-footer|Section-header|Table|Text
+0127,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,16,1025,1025,15,List-item|Page-footer|Text
+0128,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,26,1025,1025,26,List-item|Page-footer|Section-header|Text
+0129,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,44,1025,1025,27,List-item|Page-footer|Section-header|Text
+0130,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,19,1025,1025,20,List-item|Page-footer|Section-header|Text
+0131,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,38,1025,1025,25,List-item|Page-footer|Section-header|Text
+0132,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,41,1025,1025,27,List-item|Page-footer|Section-header|Text
+0133,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,24,1025,1025,24,List-item|Page-footer|Section-header|Text
+0134,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,51,1025,1025,23,Page-footer|Section-header|Text
+0135,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,32,1025,1025,22,List-item|Page-footer|Section-header|Text
+0136,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,2,1025,1025,47,List-item|Page-footer|Section-header|Text
+0137,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,5,1025,1025,24,List-item|Page-footer|Section-header|Text
+0138,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,49,1025,1025,22,List-item|Page-footer|Section-header|Text
+0139,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,1,1025,1025,52,List-item|Page-footer|Section-header|Text
+0140,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,13,1025,1025,18,List-item|Page-footer|Section-header|Text
+0141,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,14,1025,1025,22,List-item|Page-footer|Section-header|Text
+0142,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,56,1025,1025,10,Page-footer|Text
+0143,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,8,1025,1025,22,List-item|Page-footer|Section-header|Text
+0144,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,9,1025,1025,18,List-item|Page-footer|Text
+0145,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,25,1025,1025,28,List-item|Page-footer|Section-header|Text
+0146,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,40,1025,1025,18,List-item|Page-footer|Text
+0147,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,35,1025,1025,25,List-item|Page-footer|Section-header|Text
+0148,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,20,1025,1025,28,List-item|Page-footer|Section-header|Text
+0149,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,10,1025,1025,19,List-item|Page-footer|Section-header|Text
+0150,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,3,1025,1025,31,List-item|Page-footer|Section-header|Text
+0151,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,36,1025,1025,25,List-item|Page-footer|Section-header|Text
+0152,laws_and_regulations,botswana_laws,Botswana-constitution.pdf,33,1025,1025,29,List-item|Page-footer|Section-header|Text
+0153,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,26,1025,1025,10,Page-footer|Picture|Section-header|Table|Text
+0154,government_tenders,eu_tenders,EN-c4l tenderform en.pdf,5,1025,1025,24,List-item|Page-footer|Section-header|Text
+0155,government_tenders,eu_tenders,EN-Procurement Document 3 - General Administrative And Submission Clauses (GASC).pdf,6,1025,1025,24,Page-footer|Page-header|Picture|Section-header|Text
+0156,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,19,1025,1025,9,Footnote|Page-footer|Picture|Section-header|Table|Text
+0157,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,70,1025,1025,18,Caption|Page-footer|Page-header|Picture|Text
+0158,government_tenders,eu_tenders,"EN-Technical Annex A_DPR_12924-Lot 1, Tasks and DL table.pdf",8,1025,1025,2,Page-header|Table
+0159,government_tenders,eu_tenders,EN-Draft FWC for services 0142.pdf,29,1025,1025,23,Page-footer|Page-header|Picture|Section-header|Text
+0160,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,77,1025,1025,23,List-item|Page-footer|Page-header|Section-header|Text
+0161,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,21,1025,1025,18,List-item|Page-footer|Section-header|Text
+0162,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,52,1025,1025,28,List-item|Page-footer|Section-header|Text
+0163,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,19,1025,1025,16,List-item|Page-footer|Section-header|Text
+0164,government_tenders,eu_tenders,EN-Draft contract.pdf,2,1025,1025,5,Page-footer|Page-header|Section-header|Table
+0165,government_tenders,eu_tenders,EN-c4l tenderform en.pdf,1,1025,1025,14,Footnote|Page-footer|Section-header|Table|Text
+0166,government_tenders,eu_tenders,EN-Draft contract.pdf,14,1025,1025,25,List-item|Page-footer|Page-header|Section-header|Text
+0167,government_tenders,eu_tenders,EN-Draft contract.pdf,0,1025,1025,18,Page-footer|Page-header|Picture|Text|Title
+0168,government_tenders,eu_tenders,EN-Draft contract.pdf,21,1025,1025,20,List-item|Page-footer|Page-header|Section-header|Text
+0169,government_tenders,eu_tenders,EN-Draft FWC for services 0142.pdf,26,1025,1025,25,List-item|Page-footer|Page-header|Picture|Section-header|Text
+0170,government_tenders,eu_tenders,EN-Draft FWC for services 0142.pdf,31,1025,1025,22,List-item|Page-footer|Page-header|Picture|Section-header|Text
+0171,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,61,1025,1025,19,List-item|Page-footer|Section-header|Text
+0172,government_tenders,eu_tenders,EN-Procurement Document 3 - General Administrative And Submission Clauses (GASC).pdf,2,1025,1025,6,Page-footer|Page-header|Picture|Table
+0173,government_tenders,eu_tenders,EN-01. Invitation to Tender e-submission_F-COD-20-T03.pdf,1,1025,1025,16,Footnote|List-item|Page-footer|Section-header|Text
+0174,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,5,1025,1025,18,Footnote|List-item|Page-footer|Picture|Section-header|Text
+0175,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,67,1025,1025,16,Footnote|List-item|Page-footer|Page-header|Picture|Section-header|Text
+0176,government_tenders,eu_tenders,EN-Procurement Document 3 - General Administrative And Submission Clauses (GASC).pdf,15,1025,1025,25,List-item|Page-footer|Page-header|Picture|Section-header|Text
+0177,government_tenders,eu_tenders,EN-Draft contract.pdf,6,1025,1025,21,Page-footer|Page-header|Section-header|Text
+0178,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,45,1025,1025,10,Footnote|List-item|Page-footer|Picture|Section-header|Text
+0179,government_tenders,eu_tenders,EN-c4g annexivfinoffer en.pdf,3,1025,1025,5,Footnote|Page-footer|Section-header|Table
+0180,government_tenders,eu_tenders,EN-Changes No 1 to TD.pdf,0,1025,1025,14,Page-footer|Page-header|Section-header|Table|Text|Title
+0181,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,0,1025,1025,8,Page-footer|Picture|Text|Title
+0182,government_tenders,eu_tenders,EN-Draft FWC for services 0142.pdf,4,1025,1025,26,Footnote|List-item|Page-footer|Page-header|Picture|Section-header|Text
+0183,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,75,1025,1025,5,Page-footer|Page-header|Picture|Section-header
+0184,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,23,1025,1025,4,Footnote|Page-footer|Picture|Table
+0185,government_tenders,eu_tenders,EN-Procurement Document 3 - General Administrative And Submission Clauses (GASC).pdf,4,1025,1025,21,Page-footer|Page-header|Picture|Section-header|Text
+0186,government_tenders,eu_tenders,EN-Annex 2.1 - Overview of components.pdf,5,1025,1025,1,Table
+0187,government_tenders,eu_tenders,EN-c4g annexivfinoffer en.pdf,2,1025,1025,5,Footnote|Page-footer|Section-header|Table
+0188,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,56,1025,1025,15,List-item|Page-footer|Section-header|Text
+0189,government_tenders,eu_tenders,"EN-Technical Annex A_DPR_12924-Lot 1, Tasks and DL table.pdf",4,1025,1025,2,Page-header|Table
+0190,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,10,1025,1025,14,Footnote|Page-footer|Picture|Section-header|Text
+0191,government_tenders,eu_tenders,EN-ECHA2020_666_Tender Specifications_002.pdf,20,1025,1025,3,Page-footer|Picture|Table
+0192,government_tenders,eu_tenders,EN-Draft FWC for services 0142.pdf,11,1025,1025,18,Page-footer|Page-header|Picture|Section-header|Text
+0193,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,27,1025,1025,20,List-item|Page-footer|Section-header|Text
+0194,government_tenders,eu_tenders,EN-AA-000799-002-C-07_TAGUA EN.pdf,0,1025,1025,21,Footnote|List-item|Page-footer|Page-header|Text|Title
+0195,government_tenders,eu_tenders,EN-Procurement Document 3 - General Administrative And Submission Clauses (GASC).pdf,19,1025,1025,12,List-item|Page-footer|Page-header|Picture|Section-header|Table|Text
+0196,government_tenders,eu_tenders,EN-Draft FWC for services 0142.pdf,20,1025,1025,21,List-item|Page-footer|Page-header|Picture|Section-header|Text
+0197,government_tenders,eu_tenders,EN-AA-000799-002-D-01_TACONT draft.pdf,6,1025,1025,11,List-item|Page-footer|Picture|Text
+0198,government_tenders,eu_tenders,EN-Annex 2.1 - Overview of components.pdf,0,1025,1025,5,Page-header|Section-header|Table|Text
+0199,government_tenders,eu_tenders,FR-Projet de contrat-cadre 18-05-21.pdf,45,1025,1025,13,Page-footer|Section-header|Text
+0200,manuals,manuals,IBM-i-s5445349.pdf,257,1025,1025,10,Caption|List-item|Page-footer|Table|Text
+0201,manuals,manuals,IBM-i-s5445349.pdf,180,1025,1025,13,Caption|Page-footer|Section-header|Table|Text
+0202,manuals,manuals,IBM-i-s5445349.pdf,287,1025,1025,2,Page-footer|Table
+0203,manuals,manuals,IBM-i-s5445349.pdf,458,1025,1025,15,List-item|Page-footer|Section-header|Table|Text
+0204,manuals,manuals,IBM-i-s5445349.pdf,33,1025,1025,17,Caption|List-item|Page-footer|Picture|Section-header|Text
+0205,manuals,manuals,IBM-i-s5445349.pdf,48,1025,1025,24,List-item|Page-footer|Section-header|Text
+0206,manuals,manuals,IBM-i-s5445349.pdf,396,1025,1025,24,List-item|Page-footer|Section-header|Text
+0207,manuals,manuals,IBM-i-s5445349.pdf,384,1025,1025,32,List-item|Page-footer|Section-header|Text
+0208,manuals,manuals,IBM-i-s5445349.pdf,359,1025,1025,1,Page-footer
+0209,manuals,manuals,IBM-i-s5445349.pdf,13,1025,1025,2,Page-footer|Table
+0210,manuals,manuals,IBM-i-s5445349.pdf,74,1025,1025,10,List-item|Page-footer|Section-header|Text
+0211,manuals,manuals,IBM-i-s5445349.pdf,207,1025,1025,2,Page-footer|Table
+0212,manuals,manuals,IBM-i-s5445349.pdf,158,1025,1025,12,List-item|Page-footer|Section-header|Table|Text
+0213,manuals,manuals,IBM-i-s5445349.pdf,268,1025,1025,15,Page-footer|Section-header|Table|Text
+0214,manuals,manuals,IBM-i-s5445349.pdf,403,1025,1025,11,List-item|Page-footer|Section-header|Text
+0215,manuals,manuals,basic-english-language-skills.PDF,34,1025,1025,6,Caption|Page-header|Picture|Section-header
+0216,manuals,manuals,IBM-i-s5445349.pdf,352,1025,1025,4,Page-footer|Table|Text
+0217,manuals,manuals,IBM-i-s5445349.pdf,496,1025,1025,6,Page-footer|Section-header|Text
+0218,manuals,manuals,IBM-i-s5445349.pdf,252,1025,1025,17,Caption|List-item|Page-footer|Section-header|Table|Text
+0219,manuals,manuals,IBM-i-s5445349.pdf,173,1025,1025,11,List-item|Page-footer|Section-header|Text
+0220,manuals,manuals,IBM-i-s5445349.pdf,426,1025,1025,13,Caption|List-item|Page-footer|Section-header|Table|Text
+0221,manuals,manuals,IBM-i-s5445349.pdf,17,1025,1025,1,Page-footer
+0222,manuals,manuals,IBM-i-s5445349.pdf,363,1025,1025,20,Caption|List-item|Page-footer|Section-header|Table|Text
+0223,manuals,manuals,IBM-i-s5445349.pdf,419,1025,1025,24,List-item|Page-footer|Section-header|Text
+0224,manuals,manuals,IBM-i-s5445349.pdf,336,1025,1025,20,List-item|Page-footer|Section-header|Table|Text
+0225,manuals,manuals,IBM-i-s5445349.pdf,442,1025,1025,6,Caption|Page-footer|Picture|Text
+0226,manuals,manuals,IBM-i-s5445349.pdf,299,1025,1025,5,Page-footer|Table|Text
+0227,manuals,manuals,basic-english-language-skills.PDF,51,1025,1025,6,Page-footer|Page-header|Picture|Section-header|Text
+0228,manuals,manuals,IBM-i-s5445349.pdf,87,1025,1025,2,Page-footer|Table
+0229,manuals,manuals,IBM-i-s5445349.pdf,327,1025,1025,2,Page-footer|Table
+0230,manuals,manuals,IBM-i-s5445349.pdf,30,1025,1025,5,Caption|Page-footer|Picture|Text
+0231,manuals,manuals,IBM-i-s5445349.pdf,118,1025,1025,8,Caption|Page-footer|Picture|Section-header|Text
+0232,manuals,manuals,IBM-i-s5445349.pdf,310,1025,1025,13,List-item|Page-footer|Section-header|Text
+0233,manuals,manuals,IBM-i-s5445349.pdf,19,1025,1025,5,List-item|Page-footer|Section-header|Text
+0234,manuals,manuals,IBM-i-s5445349.pdf,197,1025,1025,5,Page-footer|Table|Text
+0235,manuals,manuals,IBM-i-s5445349.pdf,35,1025,1025,11,Caption|List-item|Page-footer|Picture|Section-header|Text
+0236,manuals,manuals,IBM-i-s5445349.pdf,137,1025,1025,10,Page-footer|Table|Text
+0237,manuals,manuals,IBM-i-s5445349.pdf,219,1025,1025,13,Caption|List-item|Page-footer|Section-header|Table|Text
+0238,manuals,manuals,IBM-i-s5445349.pdf,350,1025,1025,11,List-item|Page-footer|Section-header|Text
+0239,manuals,manuals,Excel Training Manual 1.pdf,5,1025,1025,14,List-item|Page-footer|Page-header|Picture|Section-header|Text
+0240,manuals,manuals,IBM-i-s5445349.pdf,177,1025,1025,15,Caption|Page-footer|Section-header|Table|Text
+0241,manuals,manuals,IBM-i-s5445349.pdf,397,1025,1025,4,Page-footer|Section-header|Text
+0242,manuals,manuals,Excel Training Manual 1.pdf,13,1025,1025,14,Page-footer|Page-header|Picture|Section-header|Text
+0243,manuals,manuals,IBM-i-s5445349.pdf,286,1025,1025,2,Page-footer|Table
+0244,manuals,manuals,IBM-i-s5445349.pdf,484,1025,1025,6,Caption|Page-footer|Picture|Section-header|Text
+0245,manuals,manuals,IBM-i-s5445349.pdf,202,1025,1025,22,List-item|Page-footer|Section-header|Text
+0246,manuals,manuals,IBM-i-s5445349.pdf,205,1025,1025,3,Caption|Page-footer|Table
+0247,manuals,manuals,basic-english-language-skills.PDF,7,1025,1025,9,Page-footer|Page-header|Picture|Section-header|Text
+0248,manuals,manuals,IBM-i-s5445349.pdf,192,1025,1025,6,Caption|Page-footer|Table|Text
+0249,manuals,manuals,IBM-i-s5445349.pdf,214,1025,1025,10,Caption|Page-footer|Section-header|Table|Text
+0250,patents,patents_cn,CN100339781C.pdf,10,1025,1025,15,Page-footer|Page-header|Text
+0251,patents,patents_cn,CN100339781C.pdf,21,1025,1025,8,Page-footer|Page-header|Picture
+0252,patents,patents_cn,CN100339781C.pdf,18,1025,1025,8,Page-footer|Page-header|Text
+0253,patents,patents_cn,CN100339781C.pdf,3,1025,1025,5,Page-header|Text
+0254,patents,patents_cn,CN100339781C.pdf,15,1025,1025,5,Page-footer|Page-header|Text
+0255,patents,patents_cn,CN100339781C.pdf,4,1025,1025,13,Page-header|Text
+0256,patents,patents_cn,CN100339781C.pdf,7,1025,1025,8,Page-footer|Page-header|Text
+0257,patents,patents_cn,CN100339781C.pdf,1,1025,1025,21,Page-header|Text
+0258,patents,patents_cn,CN100339781C.pdf,6,1025,1025,12,Page-footer|Page-header|Text
+0259,patents,patents_cn,CN100339781C.pdf,13,1025,1025,9,Page-footer|Page-header|Text
+0260,patents,patents_cn,CN100339781C.pdf,9,1025,1025,9,Page-footer|Page-header|Text
+0261,patents,patents_cn,CN100339781C.pdf,12,1025,1025,21,Page-footer|Page-header|Text
+0262,patents,patents_cn,CN100339781C.pdf,23,1025,1025,6,Caption|Page-footer|Page-header|Picture
+0263,patents,patents_cn,CN100339781C.pdf,25,1025,1025,7,Page-footer|Page-header|Picture
+0264,patents,patents_cn,CN100339781C.pdf,16,1025,1025,5,Page-footer|Page-header|Text
+0265,patents,patents_cn,CN100339781C.pdf,5,1025,1025,11,Page-footer|Page-header|Text
+0266,patents,patents_cn,CN100339781C.pdf,20,1025,1025,5,Page-footer|Page-header|Text
+0267,patents,patents_cn,CN100339781C.pdf,19,1025,1025,6,Page-footer|Page-header|Text
+0268,patents,patents_cn,CN100339781C.pdf,17,1025,1025,8,Page-footer|Page-header|Text
+0269,patents,patents_cn,CN100339781C.pdf,14,1025,1025,7,Page-footer|Page-header|Text
+0270,patents,patents_cn,CN100339781C.pdf,8,1025,1025,15,Page-footer|Page-header|Text
+0271,patents,patents_cn,CN100339781C.pdf,0,1025,1025,27,List-item|Picture|Table|Text|Title
+0272,patents,patents_cn,CN100339781C.pdf,2,1025,1025,21,Page-footer|Page-header|Text
+0273,patents,patents_ep,EP1499943B1.pdf,6,1025,1025,15,Page-footer|Page-header|Text
+0274,patents,patents_ep,EP2000008B1.pdf,8,1025,1025,21,List-item|Page-footer|Page-header|Section-header|Text
+0275,patents,patents_ep,EP3800018A1.pdf,4,1025,1025,27,List-item|Page-footer|Page-header|Section-header|Text
+0276,patents,patents_ep,EP3800018A1.pdf,3,1025,1025,48,List-item|Page-footer|Page-header|Section-header|Text
+0277,patents,patents_ep,EP2000008B1.pdf,11,1025,1025,25,List-item|Page-footer|Page-header|Text
+0278,patents,patents_ep,EP3800018A1.pdf,5,1025,1025,3,Page-footer|Page-header|Picture
+0279,patents,patents_ep,EP3800018A1.pdf,9,1025,1025,6,List-item|Page-footer|Page-header|Section-header|Text
+0280,patents,patents_ep,EP1499943B1.pdf,9,1025,1025,26,List-item|Page-footer|Page-header|Text
+0281,patents,patents_ep,EP3800018A1.pdf,0,1025,1025,25,List-item|Page-footer|Page-header|Picture|Table|Text|Title
+0282,patents,patents_ep,EP2000008B1.pdf,17,1025,1025,3,Page-footer|Page-header|Picture
+0283,patents,patents_ep,EP2000008B1.pdf,3,1025,1025,10,Page-footer|Page-header|Text
+0284,patents,patents_ep,EP1499943B1.pdf,0,1025,1025,24,List-item|Page-footer|Picture|Table|Text|Title
+0285,patents,patents_ep,EP2000008B1.pdf,18,1025,1025,12,List-item|Page-footer|Page-header|Section-header|Text
+0286,patents,patents_ep,EP1499943B1.pdf,2,1025,1025,19,Page-footer|Page-header|Section-header|Text
+0287,patents,patents_ep,EP1499943B1.pdf,8,1025,1025,31,List-item|Page-footer|Page-header|Section-header|Text
+0288,patents,patents_ep,EP1499943B1.pdf,15,1025,1025,4,Caption|Page-footer|Page-header|Picture
+0289,patents,patents_ep,EP2000008B1.pdf,16,1025,1025,3,Page-footer|Page-header|Picture
+0290,patents,patents_ep,EP2000008B1.pdf,7,1025,1025,11,Page-footer|Page-header|Text
+0291,patents,patents_ep,EP1499943B1.pdf,7,1025,1025,29,List-item|Page-footer|Page-header|Section-header|Text
+0292,patents,patents_ep,EP2000008B1.pdf,0,1025,1025,27,List-item|Page-footer|Picture|Section-header|Table|Text|Title
+0293,patents,patents_ep,EP2000008B1.pdf,6,1025,1025,13,Page-footer|Page-header|Text
+0294,patents,patents_ep,EP1499943B1.pdf,4,1025,1025,15,Page-footer|Page-header|Text
+0295,patents,patents_ep,EP1499943B1.pdf,14,1025,1025,5,Caption|Page-footer|Page-header|Picture|Text
+0296,patents,patents_ep,EP3800018A1.pdf,2,1025,1025,34,List-item|Page-footer|Page-header|Text
+0297,patents,patents_ep,EP2000008B1.pdf,5,1025,1025,12,Page-footer|Page-header|Text
+0298,patents,patents_ep,EP1499943B1.pdf,17,1025,1025,6,List-item|Page-footer|Page-header|Section-header|Text
+0299,patents,patents_ep,EP2000008B1.pdf,2,1025,1025,20,Page-footer|Page-header|Section-header|Text

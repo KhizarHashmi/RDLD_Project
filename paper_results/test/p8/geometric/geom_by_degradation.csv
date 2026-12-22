@@ -1,0 +1,17 @@
+geom,image_deg,I_mult,I_frame,I_add,n_super,n_sub
+keystoning,defocus,-0.59,-0.52,-1.01,2,3
+keystoning,illumination,0.64,0.61,-0.06,0,0
+keystoning,ink_bleeding,0.84,0.81,0.25,3,0
+keystoning,ink_holdout,-1.21,-1.13,-0.86,0,3
+keystoning,speckle,0.73,0.7,-8.53,3,2
+keystoning,texture,-2.25,-2.17,-9.12,0,5
+keystoning,vibration,1.36,1.36,-4.53,2,0
+keystoning,watermark,0.56,0.54,-0.63,1,0
+rotation,defocus,2.23,2.01,-1.76,7,1
+rotation,illumination,1.18,1.01,-1.12,2,0
+rotation,ink_bleeding,0.83,0.76,-0.81,4,0
+rotation,ink_holdout,0.02,0.05,-0.67,2,1
+rotation,speckle,1.88,1.63,-30.99,7,1
+rotation,texture,3.13,2.66,-25.09,6,0
+rotation,vibration,5.13,4.47,-17.83,10,0
+rotation,watermark,1.12,0.97,-3.16,4,0

@@ -61,7 +61,8 @@ pip install -r requirements.txt      # torch 2.5.1 + CUDA 12.1 build
 Tesseract has to be installed and on PATH for the OCR step (`p5_ocr_downstream`).
 
 ### 2.2 Folders
-Data and results are not in Git. They sit next to the repository:
+The result tables, page lists and condition lists behind the paper are in `paper_results/`. The raw data, degraded images
+and predictions are not in Git. They sit next to the repository:
 
 ```
 RDLD_Project/            this repository
@@ -263,11 +264,12 @@ Validation page set: `RDLD_data/results`; test page set: `RDLD_data_test/results
 | Second seed: τ 0.97 singles, 0.94 pairs (test pages) | test pages, `p8/seed_noise_floor/seed_noise_floor.csv` |
 | Geometric pilot: rotation compounds, keystoning does not; I_frame changes no class | test pages, `p8/geometric/geom_summary.csv`, `geom_singles.csv`, `geom_by_degradation.csv` |
 
-### Results in the long version of the paper only
-The submitted paper is 8 pages. A longer version (10 pages) had the results below, which were cut for space or because
+### Results kept from the earlier drafts
+An early 8-page draft of the paper, written for our course and never submitted to a journal or conference, left out the
+results below. A 10-page draft kept them. They were cut for space or because
 they are weaker claims. They are kept here with their source, so nothing reported earlier is lost.
 
-| Result | Why it is not in the 8-page paper | File and notes |
+| Result | Why it was left out of the 8-page draft | File and notes |
 |---|---|---|
 | Pixel-level interaction, `100 (d_A+B − d_A − d_B)` with `d = 1 − MS-SSIM`, is positive for only 17.9% (validation) and 16.7% (test) of pairs, and correlates weakly with the detector interaction (−0.33 to 0.30) | Rests on one image metric with weak correlations; no RQ needs it | `p3/iq_vs_accuracy/interaction_correlation.csv`; `docs/phases/P3_main_experiment/NOTES_alishba.md`, Section 3.3 |
 | Predicted damage and I_mult are only weakly correlated (Spearman 0.06 and 0.13) | Space; the damage-band result stays in the paper | `p7/rq1_damage/`; `docs/phases/P7_extension/NOTES_khizar.md`, Section 3.11 |
@@ -278,3 +280,22 @@ they are weaker claims. They are kept here with their source, so nothing reporte
 
 The written account of every number is in the phase notes, `docs/phases/P*/NOTES_khizar.md` and `NOTES_alishba.md`.
 The cross-RQ summary is `docs/phases/P6_writeup/RESULTS_SYNTHESIS.md`.
+
+## 5. Re-analysis for the IJDAR revision (v6, December 2026)
+
+The review of manuscript v5 asked for 10,000 bootstrap resamples, an FDR family of the 77 noncontrol pairs, reading
+without duplicate boxes, and intervals for every RQ2 correlation. All tables of v6 come from this re-analysis.
+
+| Step | Command | Output |
+|---|---|---|
+| Result folders (junctions to the data, one folder per page set and bootstrap scheme) | `python scripts/p9_setup_result_roots.py` | `../RDLD_data_rev2/{val,test,val_doc,test_doc}` |
+| Bootstrap, 10,000 resamples, CPU (numba), half the cores at low priority | `python scripts/p9_bootstrap_10k.py` (`--check` compares with the earlier tables) | `results/p3/boot`, `boot5075`, `jack`, `p8/geometric/equiv_boot` |
+| Reading with all boxes, without duplicates, and with each word read once, at 0.3, 0.5, 0.7 | `python scripts/p9_reading_variants.py` | `results/r2/pages_tau*.csv` |
+| All analyses on the new tables | `bash scripts/p9_run_analyses.sh` | the usual `results/p*` folders, and `review_v6/` |
+
+**Scoring fix.** pycocotools treats a matched ground-truth box with annotation id 0 as unmatched. Our annotation files
+start at id 0, so in all earlier tables the first Picture box of each page set counted as missed. `p9_bootstrap_10k.py`
+counts it normally; the largest change of any mAP is 0.16 points (validation) and 0.37 points (test). `--check`
+switches the old behaviour back on and reproduces the earlier tables exactly.
+
+The result tables of v6, the page lists and the condition lists are in `paper_results/`.

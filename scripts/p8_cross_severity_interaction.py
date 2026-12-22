@@ -73,7 +73,9 @@ def main():
     for m in detectors.MODELS:
         k = R.model == m
         for name in ("add", "mult"):
-            R.loc[k, f"q_{name}"] = bh(R.loc[k, f"p_{name}"])
+            t = k & ~(((R.a == "defocus") & (R.sev_a == 1)) | ((R.b == "defocus") & (R.sev_b == 1)))
+            R.loc[k & ~t, f"q_{name}"] = 1.0             # exact controls are not tests
+            R.loc[t, f"q_{name}"] = bh(R.loc[t, f"p_{name}"])
     for name in ("add", "mult"):
         sig = R[f"q_{name}"] < ALPHA
         R[f"class_{name}"] = np.where(sig & (R[f"I_{name}"] > 0), "super",
@@ -82,7 +84,7 @@ def main():
     hi_ref = R[["I_mult_same_at_sev_a", "I_mult_same_at_sev_b"]].max(axis=1)
     R["between_same_severity"] = (R.I_mult >= lo_ref) & (R.I_mult <= hi_ref)
     # defocus at severity 1 leaves the pixels unchanged: those cells are exact controls (I = 0),
-    # kept in the BH family as in p3_rq1_interaction.py but left out of every summary
+    # left out of the BH family, as in p3_rq1_interaction.py, and out of every summary
     R["control"] = ((R.a == "defocus") & (R.sev_a == 1)) | ((R.b == "defocus") & (R.sev_b == 1))
     R.to_csv(OUT / "xsev_interactions.csv", index=False)
     print(f"control cells: {int(R.control.sum())}, max |I_mult| {R[R.control].I_mult.abs().max():.4f}")
