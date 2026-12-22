@@ -1,0 +1,6 @@
+detectors,tau_single_vs_pair_benchmark,lo,hi,most_robust_single,most_robust_pair,boot_share_top_differs
+all,0.9636363387107849,0.8545454740524292,1.0,heron,heron,0.1007
+distinct_architectures,0.8666666746139526,0.8666666746139526,1.0,heron,heron,0.0642
+original3,1.0,1.0,1.0,heron,heron,0.0004
+without_rfdetr,0.9555555582046509,0.8222222328186035,1.0,heron,heron,0.0591
+first8,0.9285714030265808,0.7857142686843872,1.0,heron,heron,0.1006

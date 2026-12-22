@@ -1,4 +1,7 @@
-# RDLD: Robustness of Document Layout Analysis Under Compound Degradation
+# RDLD
+
+**Paper title:** Robustness of Document Layout Analysis Under Compound Degradation: Interaction, Ranking Stability
+and Downstream Reading
 
 **Team:** Khizar Mohammad Hashmi (26I-8009), Alishba Abbas (26I-8032). MS Data Science, FAST-NUCES, Fall 2026.
 
@@ -26,7 +29,7 @@ valid. A pilot adds two geometric degradations, rotation and keystoning (Phase P
 | See the results, phase by phase, without running anything | `explanation_guide/` (notebook with stored outputs, and the same as a PDF) |
 | Reproduce the study or run it locally | **`docs/PIPELINE.md`**, the full run order, with every command, its outputs and its run time |
 | Understand a specific number | `docs/phases/P*/NOTES_khizar.md` and `NOTES_alishba.md`, and `docs/phases/P6_writeup/RESULTS_SYNTHESIS.md` |
-| Find the file behind a number in the paper, or a result that did not fit in the 8-page paper | `docs/PIPELINE.md`, Section 4 |
+| Find the file behind a number in the paper, or a result that is not in the paper | `docs/PIPELINE.md`, Section 4 |
 | See the checks asked for in the review of the paper | `docs/phases/P8_review_checks/` |
 
 ## Reproducing the study
@@ -65,7 +68,8 @@ requirements.txt      exact package versions
 
 ## Data folders
 
-Data and results are not in Git. They sit next to the repository, and every script reads its data folder from the
+The result tables, page lists and condition lists behind the paper are in `paper_results/` (see `paper_results/README.md`).
+The raw data, degraded images and predictions are not in Git. They sit next to the repository, and every script reads its data folder from the
 `RDLD_DATA` environment variable (default `../RDLD_data`):
 
 ```

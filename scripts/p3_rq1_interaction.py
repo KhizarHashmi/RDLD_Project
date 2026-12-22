@@ -15,7 +15,7 @@ saturation as "sub-additive".
 
 Inference: 95% percentile CI and two-sided p from the paired page bootstrap, plus a BCa
 interval (columns *_bca) once the jackknife tables from p3_jackknife.py exist;
-Benjamini-Hochberg FDR across the 84 pairs within each detector and null.
+Benjamini-Hochberg FDR across the 77 noncontrol pairs within each detector and null.
 Negative control: defocus@1 is a pixel no-op, so its 7 pairs must give I = 0 exactly.
 
 Also: single-degradation curves (RoDLA-style replication) and how well the singles
@@ -113,7 +113,10 @@ def main():
     for m in detectors.MODELS:
         for name in ("add", "mult"):
             k = R.model == m
-            R.loc[k, f"q_{name}"] = bh(R.loc[k, f"p_{name}"])
+            # the seven defocus@1 controls are zero by construction, so they are not part of the family of 77 tests
+            t = k & ~((R.severity == 1) & ((R.a == "defocus") | (R.b == "defocus")))
+            R.loc[k & ~t, f"q_{name}"] = 1.0
+            R.loc[t, f"q_{name}"] = bh(R.loc[t, f"p_{name}"])
     for name in ("add", "mult"):
         sig = R[f"q_{name}"] < ALPHA
         R[f"class_{name}"] = np.where(sig & (R[f"I_{name}"] > 0), "super",

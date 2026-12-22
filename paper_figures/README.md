@@ -4,7 +4,7 @@ The result figures of the paper and the script that draws them.
 
 | File | Figure in the paper |
 |---|---|
-| `figures/fig1_example.pdf` | One page under a single degradation and a pair (in the longer version of the paper; not in the 8-page paper) |
+| `figures/fig1_example.pdf` | One page under a single degradation and a pair (in the 10-page draft; not in the 8-page draft) |
 | `figures/fig2_interaction.pdf` | Fig. 2: mean interaction per degradation pair |
 | `figures/fig3_retention.pdf` | Fig. 3: mAP retention on singles and pairs, with the mRD rank |
 | `figures/fig4_rq2.pdf` | Fig. 4: within-condition correlation with downstream quality |
